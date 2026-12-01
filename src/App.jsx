@@ -2,10 +2,10 @@ import './App.css'
 import ProfileCard from './components/ProfileCard'
 
 function App() {
-  let name = 'Devraj sharma'
+  let names = ['Devraj sharma', 'Rahul sharma', 'Aman sharma']
   return (
     <>
-      <ProfileCard name={name} />
+      <ProfileCard names={names} />
     </>
   )
 }
