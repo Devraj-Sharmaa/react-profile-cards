@@ -1,10 +1,11 @@
 const ProfileCard = ({ names }) => {
-    return
-    {
-        names.map((name) => (
-            <p>{`Components : ${name}`}</p>
-        ))
-    }
+    return (
+        <>
+            {names.map((obj) => (
+                <p key={obj.id}> {`Components : ${obj.name}`}</p>
+            ))}
+        </>
+    )
 }
 export default ProfileCard;
 
