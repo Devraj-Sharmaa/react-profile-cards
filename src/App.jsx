@@ -2,14 +2,15 @@ import './App.css'
 import ProfileCard from './components/ProfileCard'
 
 function App() {
-  // let names = [
-  //   { id: 1, name: "Devraj" },
-  //   { id: 2, name: "Bhuvan" },
-  //   { id: 3, name: "Yogesh" }
-  // ]
+  let names = [
+    { id: 1, name: "Devraj", age: 21 },
+    { id: 2, name: "Bhuvan", age: 19 },
+    { id: 3, name: "Yogesh", age: 24 },
+    { id: 4, name: "Rajesh", age: 18 }
+  ]
 
   // Empty Array to show it is not rendering anything.
-  let names = []
+  // let names = []
 
   return (
     <>
