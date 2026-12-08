@@ -1,4 +1,5 @@
 import './App.css'
+import CardWrapper from './components/CardWrapper'
 import ProfileCard from './components/ProfileCard'
 
 function App() {
@@ -17,7 +18,9 @@ function App() {
       <h1>Components...</h1>
       {/*Short-Circuit Rendering*/}
       {names.length === 0 && <p>Components Is Empty Now</p>}
-      <ProfileCard names={names} />
+      <CardWrapper>
+        <ProfileCard names={names} />
+      </CardWrapper>
     </>
   )
 }
