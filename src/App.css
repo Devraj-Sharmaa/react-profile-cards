@@ -6,3 +6,16 @@ body {
     background-color: black;
     color: wheat
 }
+
+button {
+    cursor: pointer;
+}
+
+.classList {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Wrapper {
+    width: 500px;
+}

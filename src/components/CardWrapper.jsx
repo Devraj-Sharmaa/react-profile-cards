@@ -1,6 +1,6 @@
 const CardWrapper = ({ children }) => {
     return (
-        <div>
+        <div className="Wrapper">
             {children}
         </div>
     )

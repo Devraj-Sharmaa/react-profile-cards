@@ -19,7 +19,9 @@ function App() {
       {/*Short-Circuit Rendering*/}
       {names.length === 0 && <p>Components Is Empty Now</p>}
       <CardWrapper>
-        <ProfileCard names={names} />
+        {names.map((obj) => (
+          <ProfileCard key={obj.id} user={obj} />
+        ))}
       </CardWrapper>
     </>
   )
