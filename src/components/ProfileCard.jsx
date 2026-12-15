@@ -6,7 +6,7 @@ const ProfileCard = ({ user }) => {
     //     console.log(name);
     //     console.log('Profile Viewed Successfully!');
     // })
-    const [state, setter] = useState(0)
+    const [state, stateSetter] = useState(0)
     return (
         <>
             {/* {user.map((obj) => (
