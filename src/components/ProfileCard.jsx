@@ -6,7 +6,10 @@ const ProfileCard = ({ user }) => {
     //     console.log(name);
     //     console.log('Profile Viewed Successfully!');
     // })
-    const [state, stateSetter] = useState(0)
+    const [buttonClicked, setButtonClicked] = useState(false)
+    const handleOnClick = () => {
+        setButtonClicked(true);
+    }
     return (
         <>
             {/* {user.map((obj) => (
@@ -24,7 +27,8 @@ const ProfileCard = ({ user }) => {
 
             <div className="classList">
                 <p>Components : {user.name} , Age : {user.age}</p>
-                <button>View Profile</button>
+                {buttonClicked === true ? <button>Profile Viwed</button>
+                    : <button onClick={handleOnClick}>View Profile</button>}
             </div>
 
         </>
