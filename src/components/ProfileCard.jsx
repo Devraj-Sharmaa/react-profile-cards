@@ -1,3 +1,4 @@
+import { TiSocialLinkedin, TiSocialFacebookCircular, TiSocialInstagram } from "react-icons/ti";
 import { useState } from "react";
 
 const ProfileCard = ({ user }) => {
@@ -26,8 +27,15 @@ const ProfileCard = ({ user }) => {
             {/* <p>{user ? `Component : ${user.name} and HIs Age is ${user.age}` : "Not Found"}</p> */}
 
             <div className="classList">
-                <p>Components : {user.name} , Age : {user.age}</p>
-                {buttonClicked === true ? <button>Profile Viwed</button>
+                <img src={user.imgsrc} alt={user.name} />
+                <p>Team Member : {user.name} </p>
+                <p>Designation : {user.designation} </p>
+                <p>
+                    <a href=""><TiSocialFacebookCircular /></a>
+                    <a href=""><TiSocialLinkedin /></a>
+                    <a href=""><TiSocialInstagram /></a>
+                </p>
+                {buttonClicked === true ? <button>Profile Viewed</button>
                     : <button onClick={handleOnClick}>View Profile</button>}
             </div>
 

@@ -3,11 +3,11 @@ import CardWrapper from './components/CardWrapper'
 import ProfileCard from './components/ProfileCard'
 
 function App() {
-  let names = [
-    { id: 1, name: "Devraj", age: 21 },
-    { id: 2, name: "Bhuvan", age: 19 },
-    { id: 3, name: "Yogesh", age: 24 },
-    { id: 4, name: "Rajesh", age: 18 }
+  let teamMembers = [
+    { id: 1, name: "Sonal", designation: "Software Developer", imgsrc: "https://i.pinimg.com/736x/c8/f7/59/c8f759e877592916ebe50250ce5b3269.jpg" },
+    { id: 2, name: "Rachit", designation: "UI/UX Designer", imgsrc: "https://i.pinimg.com/736x/85/25/f7/8525f7b57a9cb7b7edcf8b8455f0ed9a.jpg" },
+    { id: 3, name: "Piyush", designation: "Content Writer", imgsrc: "https://i.pinimg.com/736x/f4/0c/6f/f40c6f5fc070d90ee72eda4f797c6ad2.jpg" },
+    { id: 4, name: "Riya", designation: "UI/UX Designer", imgsrc: "https://i.pinimg.com/736x/95/bc/3e/95bc3e40e3e115fcd7708949e3c30ce7.jpg" }
   ]
 
   // Empty Array to show it is not rendering anything.
@@ -15,11 +15,11 @@ function App() {
 
   return (
     <>
-      <h1>Components...</h1>
+      <h1>Meet Our Team Members</h1>
       {/*Short-Circuit Rendering*/}
-      {names.length === 0 && <p>Components Is Empty Now</p>}
+      {teamMembers.length === 0 && <p>Components Is Empty Now</p>}
       <CardWrapper>
-        {names.map((obj) => (
+        {teamMembers.map((obj) => (
           <ProfileCard key={obj.id} user={obj} />
         ))}
       </CardWrapper>
