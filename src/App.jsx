@@ -15,7 +15,7 @@ function App() {
 
   return (
     <>
-      <h1>Meet Our Team Members</h1>
+      <h1 className='bg-red-800 text-4xl text-white text-center'>Meet Our Team Members</h1>
       {/*Short-Circuit Rendering*/}
       {teamMembers.length === 0 && <p>Components Is Empty Now</p>}
       <CardWrapper>
